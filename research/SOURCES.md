@@ -37,3 +37,6 @@
 - [Обучение через контакты](contact-driven-learning.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/contact-driven-learning.md). Всего 30 исходных документов с дополнениями.
 
 - [От готового прототипа к доступному результату](prototype-to-accessible-product.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/prototype-to-accessible-product.md). Всего 31 исходный документ с дополнениями.
+
+- [CBA — адаптация готового](constraint-based-adaptation.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/constraint-based-adaptation.md).
+- [EBR — устранение порога входа](entry-barrier-removal.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/entry-barrier-removal.md). Всего 33 исходных документа с дополнениями.
