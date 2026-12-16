@@ -58,3 +58,7 @@ L1 — фактические знания; L2 — процедурная пам
 
 ## Интеграция методологий
 [TAP](../research/tool-aware-planning.md), [ALE](../research/autonomous-self-developing-intelligence/learning-and-execution.md), [ASDI](../research/autonomous-self-developing-intelligence/README.md), [SDIA](../research/self-developing-intelligence-architecture/README.md), [RASI](../research/recursive-ai-self-improvement.md), [REDI](../research/recursive-experience-driven-intelligence.md), [RSC](../research/recursive-scientific-creator.md). RSC — дополнительный исследовательский профиль, не обязательный для обычных задач.
+
+
+## Два контура улучшения
+[PAP](08-intent-to-result.md) дополняет ALE анализом пользовательских барьеров: одновременно улучшать техническое выполнение и уменьшать необходимые знания и действия пользователя, не скрывая существенные риски и не убирая обязательные подтверждения.
