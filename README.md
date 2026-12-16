@@ -71,3 +71,7 @@ agent/
 ### Самостоятельные принципы PAP
 - [CBA: адаптация готового под ограничения](research/constraint-based-adaptation.md).
 - [EBR: устранение порога входа](research/entry-barrier-removal.md).
+
+
+## EPE — извлечение практических принципов из опыта
+[Архитектура извлекателя](docs/09-experience-principle-extractor.md): граф решений, анализ контраста, независимые намерения, поиск методов, проверка и обучение на обратной связи. [Полная методология](research/experience-to-principle-extraction.md). Проект.
