@@ -28,3 +28,7 @@ SQLite FTS5 и метаданные: тип задачи, инструмент, 
 
 ## Методы
 [SDIA](../research/self-developing-intelligence-architecture/README.md), [REDI](../research/recursive-experience-driven-intelligence.md), [RASI](../research/recursive-ai-self-improvement.md), [EFI](../research/experience-first-intelligence.md).
+
+
+## Опыт взаимодействий и карта компетенций
+[CDL](07-contact-driven-learning.md) добавляет журнал обращений, ответы, проверенные компетенции, границы ответственности и тематические перенаправления. Карточка контакта обновляется по свидетельствам, не по впечатлению модели. Полученные инструкции передаются в ALE на проверку навыка.
