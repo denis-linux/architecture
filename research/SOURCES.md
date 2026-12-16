@@ -30,3 +30,6 @@
 - [Локальная копия: bidirectional-goal-planning.md](bidirectional-goal-planning.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/bidirectional-goal-planning.md)
 - [Локальная копия: human-workflow-learning-architecture/README.md](human-workflow-learning-architecture/README.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/human-workflow-learning-architecture/README.md)
 - [Локальная копия: research-first-development.md](research-first-development.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/research-first-development.md)
+
+## Дополнение: 16.12.2026
+- [Диагностика и исправление ошибок](error-diagnosis-and-correction.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/error-diagnosis-and-correction.md). Теперь 29 исходных документов (28 первоначальных + 1 дополнение).
