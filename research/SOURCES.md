@@ -40,3 +40,5 @@
 
 - [CBA — адаптация готового](constraint-based-adaptation.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/constraint-based-adaptation.md).
 - [EBR — устранение порога входа](entry-barrier-removal.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/entry-barrier-removal.md). Всего 33 исходных документа с дополнениями.
+
+- [EPE — извлечение практических принципов](experience-to-principle-extraction.md) — [оригинал](https://github.com/denis-linux/methodology/blob/main/experience-to-principle-extraction.md). Всего 34 исходных документа с дополнениями.
