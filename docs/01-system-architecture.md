@@ -81,3 +81,6 @@ L1 — фактические знания; L2 — процедурная пам
 
 ## SPE/1 — Observation-driven Simulation
 [Next project](https://github.com/denis-linux/AGI/blob/main/SIMULATION-PROJECT.md): observed trajectories → state model → bounded alternative rollouts → dry-run → authorized execution → verify actual result. Separate forecasts from execution, preserve permissions. Proposed.
+
+## PEL/1 — predictive execution loop
+[Simulation](https://github.com/denis-linux/AGI/blob/main/SIMULATION-PROJECT.md): direct authorized tool feedback, bounded corrective iterations, adaptive lookahead, guidance when human action required, verified terminal outcome. Proposed.
