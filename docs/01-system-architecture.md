@@ -78,3 +78,6 @@ L1 — фактические знания; L2 — процедурная пам
 
 ## SIS/1 — моделирование среды и решений
 [Спецификация](https://github.com/denis-linux/AGI/blob/main/SITUATED-INTELLIGENCE-SIMULATION.md): Coordinator строит ограниченную модель ситуации, планировщик прогнозирует альтернативные переходы, Verifier сверяет результаты с наблюдениями. Исполнение и симуляция разделены. Рефлексия извлекает наблюдаемые затруднения и кандидаты автоматизации. Проект.
+
+## SPE/1 — Observation-driven Simulation
+[Next project](https://github.com/denis-linux/AGI/blob/main/SIMULATION-PROJECT.md): observed trajectories → state model → bounded alternative rollouts → dry-run → authorized execution → verify actual result. Separate forecasts from execution, preserve permissions. Proposed.
